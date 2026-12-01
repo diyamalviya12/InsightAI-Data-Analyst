@@ -1,0 +1,13 @@
+Date,Region,Product,Units_Sold,Revenue,Customer_Rating
+2026-01,North,Laptop,120,72000,4.5
+2026-02,South,Phone,95,38000,4.1
+2026-03,East,Tablet,80,24000,3.9
+2026-04,West,Laptop,110,66000,
+2026-05,North,Phone,135,81000,4.6
+2026-06,South,Tablet,105,42000,4.0
+2026-07,East,Laptop,90,27000,4.2
+2026-08,West,Phone,125,75000,4.4
+2026-09,North,Tablet,150,90000,4.7
+2026-10,South,Laptop,115,46000,4.2
+2026-11,East,Phone,100,30000,4.0
+2026-12,West,Tablet,140,84000,4.6
